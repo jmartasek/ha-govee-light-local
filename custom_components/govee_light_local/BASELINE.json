@@ -1,0 +1,18 @@
+{
+  "core_version": "2026.11.3",
+  "library_version": "3.3.1",
+  "source": "https://github.com/home-assistant/core/tree/2026.11.3/homeassistant/components/govee_light_local",
+  "upstream_sha256": {
+    "__init__.py": "73ef691002b7bb0eb601ba94d1ed7661be0d62a647f7e39baf60b9b205396db0",
+    "config_flow.py": "56fa566e302c704899f82fbebf096297a0227e216cf11404c0267606b87e1f44",
+    "const.py": "327db786afd19411c0509e4fc353c7da6ed6db8353b52ebd5d25ad354d602e83",
+    "coordinator.py": "57d9bedf84ae346f4e790524ffed5bfdf14d7e0ed53662542f3b29c5b8bc6cca",
+    "diagnostics.py": "5850237688c114c6d68d662173f127353a8e3485f9c36c8284e43f63df66e499",
+    "icons.json": "599aaac786a2638382eeabfdcf772d3fa76e95f53769532edbfa252a67c43fa2",
+    "light.py": "f0f2da9331d97417a0bd49342e1bc0e59a385248deb1e653bba1072db542247b",
+    "manifest.json": "8494c5eed6b87fe7deaf9936a4947b1261556ca1c9a8ee8f4557a284d4571055",
+    "strings.json": "548505ab701870fd37069bb0cd48a061881d340df28da500d3bfd380f22eeeef",
+    "translations/en.json": "5ab7b36864c22fea5604d7e97bef12ced38e2335a418215a67bf682539652088",
+    "translations/cs.json": "2df00f10688162a58b0797981c93bb06754e060c22f3fc55f4f766f03a3db615"
+  }
+}

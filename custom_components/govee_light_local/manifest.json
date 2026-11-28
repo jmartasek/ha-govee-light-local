@@ -1,0 +1,24 @@
+{
+  "domain": "govee_light_local",
+  "name": "Govee lights local",
+  "categories": [
+    "lighting"
+  ],
+  "codeowners": [
+    "@jmartasek"
+  ],
+  "config_flow": true,
+  "connectivity": [
+    "network"
+  ],
+  "dependencies": [
+    "network"
+  ],
+  "documentation": "https://github.com/jmartasek/ha-govee-light-local",
+  "iot_class": "local_push",
+  "requirements": [
+    "govee-local-api==3.3.1"
+  ],
+  "version": "2026.11.3.1",
+  "issue_tracker": "https://github.com/jmartasek/ha-govee-light-local/issues"
+}
