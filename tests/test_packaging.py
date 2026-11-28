@@ -3,6 +3,7 @@
 import hashlib
 import json
 from pathlib import Path
+import struct
 
 ROOT = Path(__file__).resolve().parents[1]
 COMPONENT = ROOT / "custom_components/govee_light_local"
@@ -18,6 +19,10 @@ def test_hacs_metadata_and_single_integration():
     assert manifest["domain"] == "govee_light_local"
     assert manifest["requirements"] == ["govee-local-api==3.3.1"]
     assert (COMPONENT / "catalogues/H80D1.json").is_file()
+    for name, size in [("icon.png", 256), ("icon@2x.png", 512)]:
+        data = (COMPONENT / "brand" / name).read_bytes()
+        assert data.startswith(b"\x89PNG\r\n\x1a\n")
+        assert struct.unpack(">II", data[16:24]) == (size, size)
 
 
 def test_only_intended_upstream_files_have_changed():
